@@ -1,18 +1,23 @@
 # Reel promocional (HyperFrames)
 
-Vídeo vertical 9:16 de 20 segundos para Instagram, hecho con [HyperFrames](https://hyperframes.heygen.com).
+Vídeo vertical 9:16 de 25 segundos para Instagram, hecho con [HyperFrames](https://hyperframes.heygen.com). Apartamentos en Somo (Cantabria).
 
-**Estado:** borrador. Las fotos son huecos de ejemplo y faltan el nombre y la ubicación.
+## Escenas
+1. Playa de Somo · «Tu escapada junto a la playa»
+2. Jardín · «Espacio para toda la familia»
+3. Terraza · «Cenas al aire libre»
+4. Salón · «Siéntete como en casa»
+5. Cocina · «Todo listo para ti»
+6. Dormitorio · «Dormitorios llenos de luz»
+7. Playa · «El mar te espera»
+8. Cierre · «Tu casa en Somo · Reserva tus fechas»
 
-## Qué cambiar
-- `assets/foto1.jpg`: dormitorio (vertical).
-- `assets/foto2.jpg`: salón o cocina (vertical).
-- `assets/foto3.jpg`: terraza, zona o playa (vertical). También sale en el cierre.
-- En `index.html`: `[Nombre]` y `[Ciudad · Zona]`, y los textos de cada escena.
+## Cambiar fotos o textos
+Las fotos están en `assets/` (playa, jardin, terraza, salon, cocina, dormitorio). Si cambias una por otra de distinto tamaño, actualiza su anchura en la llamada `scene(...)` de `index.html`.
 
 ## Renderizar
 ```bash
-npx hyperframes@0.10.21 render --output reel.mp4
+npx hyperframes@0.10.21 render --quality delivery --output reel.mp4
 ```
 
-La música se añade mejor desde Instagram al publicar (audios en tendencia).
+La música se añade mejor desde Instagram al publicar.

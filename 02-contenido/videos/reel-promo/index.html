@@ -21,98 +21,102 @@
       #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: var(--font-body); }
       .clip { position: absolute; inset: 0; overflow: hidden; }
 
-      /* ---------- Escena 1: amanecer ---------- */
-      #s1 { background: linear-gradient(180deg, #f7c59f 0%, #f4a582 38%, #f6d7b0 62%); }
-      #sun { position: absolute; left: 390px; top: 900px; width: 300px; height: 300px; border-radius: 50%;
-             background: radial-gradient(circle, #fff3d6 0%, #ffd58a 55%, #f9b368 100%);
-             box-shadow: 0 0 160px 60px rgba(255, 214, 150, 0.55); }
-      #s1 .seaMask { position: absolute; left: 0; right: 0; top: 1191px; bottom: 0;
-                     background: linear-gradient(180deg, #2c7a96 0%, #1f5f7a 60%, #174a60 100%); }
-      .wave { position: absolute; left: -200px; width: 1480px; height: 6px; border-radius: 3px; background: rgba(255, 240, 220, 0.35); }
-      #s1 .kicker { position: absolute; top: 300px; width: 100%; text-align: center; color: #7a3a1c;
-                    font-size: 38px; letter-spacing: 0.32em; font-weight: 600; text-transform: uppercase; }
-      #s1 h1 { position: absolute; top: 380px; left: 90px; right: 90px; text-align: center; color: var(--ink);
-               font-family: var(--font-display); font-weight: 600; font-size: 116px; line-height: 1.04; }
+      /* Fotos a pantalla completa con paneo lento */
+      .photo { position: absolute; top: -60px; left: 0; height: 2040px; width: auto; max-width: none; }
+      .shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 30%, rgba(20,14,10,0.68) 66%, rgba(20,14,10,0.78) 100%); }
+      .caption { position: absolute; left: 130px; right: 130px; bottom: 700px; color: var(--white); }
+      .caption .tag { display: inline-block; padding: 14px 28px; border-radius: 40px; background: var(--terracotta);
+                      font-size: 34px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 30px; }
+      .caption h2 { font-family: var(--font-display); font-weight: 600; font-size: 100px; line-height: 1.04;
+                    text-shadow: 0 4px 24px rgba(0,0,0,0.35); }
+      .caption h2 em { font-style: italic; font-weight: 500; }
+
+      /* Escena 1: gancho sobre la playa */
+      #s1 .topShade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10,30,45,0.55) 0%, rgba(10,30,45,0.15) 40%, rgba(0,0,0,0) 60%); }
+      #s1 .kicker { position: absolute; top: 300px; width: 100%; text-align: center; color: var(--white);
+                    font-size: 40px; letter-spacing: 0.32em; font-weight: 700; text-transform: uppercase;
+                    text-shadow: 0 2px 16px rgba(0,0,0,0.45); }
+      #s1 h1 { position: absolute; top: 380px; left: 90px; right: 90px; text-align: center; color: var(--white);
+               font-family: var(--font-display); font-weight: 600; font-size: 124px; line-height: 1.04;
+               text-shadow: 0 6px 30px rgba(0,0,0,0.45); }
       #s1 h1 em { font-style: italic; font-weight: 500; }
       #s1 h1 span, #s1 h1 em { display: inline-block; }
 
-      /* ---------- Escenas de foto ---------- */
-      .photo { position: absolute; left: -60px; top: -60px; width: 1200px; height: 2040px; object-fit: cover; }
-      .shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 35%, rgba(20,14,10,0.7) 75%, rgba(20,14,10,0.78) 100%); }
-      .caption { position: absolute; left: 130px; right: 130px; bottom: 700px; color: var(--white); }
-      .caption .tag { display: inline-block; padding: 14px 28px; border-radius: 40px; background: var(--terracotta);
-                      font-size: 34px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 34px; }
-      .caption h2 { font-family: var(--font-display); font-weight: 600; font-size: 100px; line-height: 1.04; }
-      .caption h2 em { font-style: italic; font-weight: 500; }
-      .wipe { position: absolute; inset: 0; background: var(--sand); }
-
-      /* ---------- Escena final: CTA ---------- */
-      #s5 { background: var(--sand); }
-      #s5 .sea { position: absolute; left: 0; right: 0; top: 1420px; bottom: 0; background: linear-gradient(180deg, #2c7a96 0%, #1f5f7a 60%, #174a60 100%); }
-      #s5 .sea .wave { background: rgba(255, 240, 220, 0.3); }
-      #s5 .arch { position: absolute; left: 170px; top: 140px; width: 740px; height: 660px; border-radius: 370px 370px 0 0; overflow: hidden; }
-      #s5 .arch img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 35%; }
-      #s5 .name { position: absolute; top: 840px; width: 100%; text-align: center; font-family: var(--font-display);
+      /* Escena final: llamada a la acción */
+      #s8 { background: var(--sand); }
+      #s8 .sea { position: absolute; left: 0; right: 0; top: 1420px; bottom: 0; background: linear-gradient(180deg, #2c7a96 0%, #1f5f7a 60%, #174a60 100%); }
+      #s8 .wave { position: absolute; left: -200px; width: 1480px; height: 6px; border-radius: 3px; background: rgba(255, 240, 220, 0.3); }
+      #s8 .arch { position: absolute; left: 170px; top: 140px; width: 740px; height: 660px; border-radius: 370px 370px 0 0; overflow: hidden; }
+      #s8 .arch img { position: absolute; top: -50px; left: -560px; height: 760px; width: auto; max-width: none; }
+      #s8 .name { position: absolute; top: 840px; width: 100%; text-align: center; font-family: var(--font-display);
                   font-weight: 600; font-size: 96px; color: var(--ink); line-height: 1.05; }
-      #s5 .place { position: absolute; top: 955px; width: 100%; text-align: center; font-size: 40px; letter-spacing: 0.24em;
-                   text-transform: uppercase; color: var(--sea); font-weight: 600; }
-      #s5 .cta { position: absolute; top: 1035px; left: 170px; width: 740px; padding: 38px 0; border-radius: 70px; text-align: center;
+      #s8 .name em { font-style: italic; font-weight: 500; }
+      #s8 .place { position: absolute; top: 958px; width: 100%; text-align: center; font-size: 38px; letter-spacing: 0.22em;
+                   text-transform: uppercase; color: var(--sea); font-weight: 700; }
+      #s8 .cta { position: absolute; top: 1035px; left: 170px; width: 740px; padding: 38px 0; border-radius: 70px; text-align: center;
                  background: var(--terracotta); color: var(--white); font-size: 52px; font-weight: 700; }
-      #s5 .sub { position: absolute; top: 1180px; width: 100%; text-align: center; font-size: 38px; color: var(--ink); }
+      #s8 .sub { position: absolute; top: 1180px; width: 100%; text-align: center; font-size: 38px; color: var(--ink); }
     </style>
   </head>
   <body>
-    <div id="root" data-composition-id="main" data-start="0" data-duration="20" data-width="1080" data-height="1920">
+    <div id="root" data-composition-id="main" data-start="0" data-duration="25" data-width="1080" data-height="1920">
 
-      <!-- Escena 1 · Gancho (0 – 3.6 s) -->
-      <section id="s1" class="clip" data-start="0" data-duration="3.6" data-track-index="0">
-        <div id="sun"></div>
-        <div class="seaMask"></div>
-        <div class="wave" style="top: 1260px"></div>
-        <div class="wave" style="top: 1380px"></div>
-        <div class="wave" style="top: 1530px"></div>
-        <div class="wave" style="top: 1710px"></div>
-        <div class="kicker">Tu próxima escapada</div>
-        <h1 id="hook"><span class="l1">Despierta</span><br /><em class="l2">cerca del mar</em></h1>
+      <!-- 1 · Playa de Somo (0 – 3.4 s) -->
+      <section id="s1" class="clip" data-start="0" data-duration="3.4" data-track-index="0" style="z-index:1">
+        <img class="photo" src="assets/playa.jpg" alt="" />
+        <div class="topShade"></div>
+        <div class="kicker">Somo · Cantabria</div>
+        <h1><span class="l1">Tu escapada</span><br /><em class="l2">junto a la playa</em></h1>
       </section>
 
-      <!-- Escena 2 · Dormitorio (3.6 – 7.6 s) -->
-      <section id="s2" class="clip" data-start="3.6" data-duration="4" data-track-index="0">
-        <img class="photo" src="assets/foto1.jpg" alt="" />
+      <!-- 2 · Jardín (3 – 6.4 s) -->
+      <section id="s2" class="clip" data-start="3" data-duration="3.4" data-track-index="1" style="z-index:2">
+        <img class="photo" src="assets/jardin.jpg" alt="" />
         <div class="shade"></div>
-        <div class="caption">
-          <div class="tag">Descanso</div>
-          <h2>Dormitorios<br /><em>llenos de luz</em></h2>
-        </div>
-        <div class="wipe"></div>
+        <div class="caption"><div class="tag">Jardín</div><h2>Espacio para<br /><em>toda la familia</em></h2></div>
       </section>
 
-      <!-- Escena 3 · Salón y cocina (7.6 – 11.6 s) -->
-      <section id="s3" class="clip" data-start="7.6" data-duration="4" data-track-index="0">
-        <img class="photo" src="assets/foto2.jpg" alt="" />
+      <!-- 3 · Terraza (6 – 9.4 s) -->
+      <section id="s3" class="clip" data-start="6" data-duration="3.4" data-track-index="0" style="z-index:3">
+        <img class="photo" src="assets/terraza.jpg" alt="" />
         <div class="shade"></div>
-        <div class="caption">
-          <div class="tag">Como en casa</div>
-          <h2>Todo listo<br /><em>para ti</em></h2>
-        </div>
+        <div class="caption"><div class="tag">Terraza</div><h2>Cenas<br /><em>al aire libre</em></h2></div>
       </section>
 
-      <!-- Escena 4 · Zona (11.6 – 15.4 s) -->
-      <section id="s4" class="clip" data-start="11.6" data-duration="3.8" data-track-index="0">
-        <img class="photo" src="assets/foto3.jpg" alt="" />
+      <!-- 4 · Salón (9 – 12.4 s) -->
+      <section id="s4" class="clip" data-start="9" data-duration="3.4" data-track-index="1" style="z-index:4">
+        <img class="photo" src="assets/salon.jpg" alt="" />
         <div class="shade"></div>
-        <div class="caption">
-          <div class="tag">La zona</div>
-          <h2>Disfruta<br /><em>a tu ritmo</em></h2>
-        </div>
+        <div class="caption"><div class="tag">Salón</div><h2>Siéntete<br /><em>como en casa</em></h2></div>
       </section>
 
-      <!-- Escena 5 · Llamada a la acción (15.4 – 20 s) -->
-      <section id="s5" class="clip" data-start="15.4" data-duration="4.6" data-track-index="0">
+      <!-- 5 · Cocina (12 – 15.4 s) -->
+      <section id="s5" class="clip" data-start="12" data-duration="3.4" data-track-index="0" style="z-index:5">
+        <img class="photo" src="assets/cocina.jpg" alt="" />
+        <div class="shade"></div>
+        <div class="caption"><div class="tag">Cocina</div><h2>Todo listo<br /><em>para ti</em></h2></div>
+      </section>
+
+      <!-- 6 · Dormitorio (15 – 18.4 s) -->
+      <section id="s6" class="clip" data-start="15" data-duration="3.4" data-track-index="1" style="z-index:6">
+        <img class="photo" src="assets/dormitorio.jpg" alt="" />
+        <div class="shade"></div>
+        <div class="caption"><div class="tag">Descanso</div><h2>Dormitorios<br /><em>llenos de luz</em></h2></div>
+      </section>
+
+      <!-- 7 · Playa otra vez (18 – 19.4 s): puente al cierre -->
+      <section id="s7" class="clip" data-start="18" data-duration="2.6" data-track-index="0" style="z-index:7">
+        <img class="photo" src="assets/playa.jpg" alt="" />
+        <div class="shade"></div>
+        <div class="caption"><div class="tag">Playa de Somo</div><h2>El mar<br /><em>te espera</em></h2></div>
+      </section>
+
+      <!-- 8 · Llamada a la acción (19 – 24 s) -->
+      <section id="s8" class="clip" data-start="20.2" data-duration="4.8" data-track-index="1" style="z-index:8">
         <div class="sea"><div class="wave" style="top: 90px"></div><div class="wave" style="top: 220px"></div><div class="wave" style="top: 380px"></div></div>
-        <div class="arch"><img src="assets/foto3.jpg" alt="" /></div>
-        <div class="name">[Nombre]</div>
-        <div class="place">[Ciudad · Zona]</div>
+        <div class="arch"><img src="assets/jardin.jpg" alt="" /></div>
+        <div class="name">Tu casa <em>en Somo</em></div>
+        <div class="place">Cantabria · Playa de Somo</div>
         <div class="cta">Reserva tus fechas</div>
         <div class="sub">Escríbenos por mensaje directo</div>
       </section>
@@ -121,35 +125,43 @@
     <script>
       window.__timelines = window.__timelines || {};
       const tl = gsap.timeline({ paused: true });
+      const FADE = 0.4;
 
-      // Escena 1: el sol sale, las olas se mueven, entra el texto
-      tl.fromTo("#sun", { y: 160 }, { y: 0, duration: 3.2, ease: "power2.out" }, 0);
-      tl.fromTo("#s1 .wave", { x: -120, opacity: 0 }, { x: 80, opacity: 1, duration: 3.4, ease: "sine.inOut", stagger: 0.05 }, 0);
+      // Paneo horizontal: c0 y c1 son el punto de la foto (0 a 1) que queda centrado al principio y al final
+      function pan(sel, width, c0, c1, start, dur) {
+        const x0 = 540 - c0 * width, x1 = 540 - c1 * width;
+        tl.fromTo(sel + " .photo", { x: x0, scale: 1.0 }, { x: x1, scale: 1.04, duration: dur, ease: "none" }, start);
+      }
+      function scene(sel, width, c0, c1, start, dur, fadeIn) {
+        if (fadeIn) tl.fromTo(sel, { opacity: 0 }, { opacity: 1, duration: FADE, ease: "power1.out" }, start);
+        pan(sel, width, c0, c1, start, dur);
+        tl.fromTo(sel + " .tag", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, start + 0.3);
+        tl.fromTo(sel + " h2", { opacity: 0, y: 60 }, { opacity: 1, y: 0, duration: 0.7, ease: "power3.out" }, start + 0.45);
+      }
+
+      // 1 · Gancho: la foto y el título ya se ven en el primer fotograma (miniatura)
+      pan("#s1", 4484, 0.40, 0.52, 0, 3.4);
       tl.fromTo("#s1 .kicker", { y: 20 }, { y: 0, duration: 0.8, ease: "power3.out" }, 0);
       tl.fromTo("#s1 .l1", { y: 30 }, { y: 0, duration: 0.8, ease: "power3.out" }, 0);
       tl.fromTo("#s1 .l2", { opacity: 0, y: 50 }, { opacity: 1, y: 0, duration: 0.7, ease: "power3.out" }, 0.4);
 
-      // Escenas de foto: zoom lento (Ken Burns) + texto
-      function photoScene(sel, start, dur, dir) {
-        tl.fromTo(sel + " .photo", { scale: 1.0, x: -20 * dir }, { scale: 1.1, x: 20 * dir, duration: dur, ease: "none" }, start);
-        tl.fromTo(sel + " .tag", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, start + 0.35);
-        tl.fromTo(sel + " h2", { opacity: 0, y: 60 }, { opacity: 1, y: 0, duration: 0.7, ease: "power3.out" }, start + 0.55);
-      }
-      // Transición: cortina color arena que se retira hacia arriba
-      tl.fromTo("#s2 .wipe", { yPercent: 0 }, { yPercent: -100, duration: 0.6, ease: "power3.inOut" }, 3.6);
-      photoScene("#s2", 3.6, 4, 1);
-      photoScene("#s3", 7.6, 4, -1);
-      photoScene("#s4", 11.6, 3.8, 1);
+      scene("#s2", 3626, 0.58, 0.74, 3, 3.4, true);
+      scene("#s3", 2744, 0.46, 0.58, 6, 3.4, true);
+      scene("#s4", 2796, 0.48, 0.68, 9, 3.4, true);
+      scene("#s5", 2720, 0.42, 0.56, 12, 3.4, true);
+      scene("#s6", 2796, 0.48, 0.66, 15, 3.4, true);
+      scene("#s7", 4484, 0.50, 0.58, 18, 2.6, true);
 
-      // Escena 5: CTA
-      tl.fromTo("#s5 .arch", { opacity: 0, y: 80, scale: 0.94 }, { opacity: 1, y: 0, scale: 1, duration: 0.8, ease: "power3.out" }, 15.4);
-      tl.fromTo("#s5 .sea .wave", { x: -80 }, { x: 80, duration: 4.6, ease: "sine.inOut", stagger: 0.1 }, 15.4);
-      tl.fromTo("#s5 .arch img", { scale: 1.12 }, { scale: 1.0, duration: 4.6, ease: "none" }, 15.4);
-      tl.fromTo("#s5 .name", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.6, ease: "power3.out" }, 15.9);
-      tl.fromTo("#s5 .place", { opacity: 0 }, { opacity: 1, duration: 0.6 }, 16.2);
-      tl.fromTo("#s5 .cta", { opacity: 0, scale: 0.85 }, { opacity: 1, scale: 1, duration: 0.6, ease: "back.out(1.8)" }, 16.6);
-      tl.to("#s5 .cta", { scale: 1.05, duration: 0.5, ease: "sine.inOut", yoyo: true, repeat: 3 }, 17.4);
-      tl.fromTo("#s5 .sub", { opacity: 0 }, { opacity: 0.8, duration: 0.6 }, 17.0);
+      // 8 · Cierre
+      tl.fromTo("#s8", { opacity: 0 }, { opacity: 1, duration: FADE, ease: "power1.out" }, 20.2);
+      tl.fromTo("#s8 .wave", { x: -80 }, { x: 80, duration: 4.8, ease: "sine.inOut", stagger: 0.1 }, 20.2);
+      tl.fromTo("#s8 .arch", { y: 80, scale: 0.94 }, { y: 0, scale: 1, duration: 0.8, ease: "power3.out" }, 20.2);
+      tl.fromTo("#s8 .arch img", { scale: 1.1 }, { scale: 1.0, duration: 4.8, ease: "none" }, 20.2);
+      tl.fromTo("#s8 .name", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.6, ease: "power3.out" }, 20.6);
+      tl.fromTo("#s8 .place", { opacity: 0 }, { opacity: 1, duration: 0.6 }, 20.9);
+      tl.fromTo("#s8 .cta", { opacity: 0, scale: 0.85 }, { opacity: 1, scale: 1, duration: 0.6, ease: "back.out(1.8)" }, 21.3);
+      tl.to("#s8 .cta", { scale: 1.05, duration: 0.5, ease: "sine.inOut", yoyo: true, repeat: 3 }, 22.1);
+      tl.fromTo("#s8 .sub", { opacity: 0 }, { opacity: 0.8, duration: 0.6 }, 21.7);
 
       window.__timelines["main"] = tl;
       tl.seek(0);
