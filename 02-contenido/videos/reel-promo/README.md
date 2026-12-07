@@ -20,4 +20,4 @@ Las fotos están en `assets/` (playa, jardin, terraza, salon, cocina, dormitorio
 npx hyperframes@0.10.21 render --quality delivery --output reel.mp4
 ```
 
-La música se añade mejor desde Instagram al publicar.
+La música (`assets/musica.wav`) es original, generada con `musica/componer.py`: libre de derechos, se puede usar en anuncios.
