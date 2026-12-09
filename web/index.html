@@ -10,6 +10,9 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_ES">
   <meta name="theme-color" content="#16324F">
+  <meta property="og:image" content="img/og-image.jpg">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 
   <!-- Tipografías: Lora (títulos) + Plus Jakarta Sans (textos) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -42,13 +45,8 @@
   <header id="cabecera" class="sticky top-0 z-50 border-b border-mar/10 bg-arena/90 backdrop-blur-md">
     <div class="mx-auto flex h-[72px] max-w-7xl items-center justify-between gap-4 px-[max(4vw,16px)]">
       <a href="#inicio" class="flex items-center gap-2.5" aria-label="Apartamentos Turísticos Somo, ir al inicio">
-        <!-- Logo: ola + sol -->
-        <svg class="h-9 w-9 shrink-0" viewBox="0 0 40 40" aria-hidden="true">
-          <circle cx="20" cy="20" r="20" fill="#16324F"/>
-          <circle cx="26" cy="14" r="5" fill="#EAE3D9"/>
-          <path d="M6 25c3-3 6-3 9 0s6 3 9 0 6-3 9 0" stroke="#7FB0D8" stroke-width="2.4" fill="none" stroke-linecap="round"/>
-          <path d="M8 30c3-2.4 5.5-2.4 8 0s5.5 2.4 8 0 5.5-2.4 8 0" stroke="#FAF8F5" stroke-width="2" fill="none" stroke-linecap="round"/>
-        </svg>
+        <!-- Logo -->
+        <img src="img/logo-160.webp" alt="" width="48" height="48" class="h-12 w-12 shrink-0 drop-shadow-sm">
         <span class="leading-tight">
           <span class="block whitespace-nowrap font-serif text-[16px] font-semibold text-mar sm:text-[17px]">Apartamentos Turísticos Somo</span>
           <span class="hidden text-xs text-tinta/60 sm:block">Somo · Cantabria</span>
@@ -129,7 +127,9 @@
         </div>
         <div class="absolute inset-0 -z-10 bg-gradient-to-b from-arena/70 via-arena/20 to-mar/30"></div>
 
-        <div class="mx-auto flex min-h-[calc(100svh-72px)] max-w-6xl flex-col justify-center gap-10 px-[max(5vw,16px)] py-16 xl:px-0 md:min-h-[640px]">
+        <div class="relative mx-auto flex min-h-[calc(100svh-72px)] max-w-6xl flex-col justify-center gap-10 px-[max(5vw,16px)] py-16 xl:px-0 md:min-h-[640px]">
+          <!-- Logo grande en escritorio -->
+          <img src="img/logo-512.webp" alt="Logotipo Apartamentos Turísticos Somo · Disfruta Cantabria" width="300" height="300" class="pointer-events-none absolute right-0 top-14 hidden h-[300px] w-[300px] rounded-full shadow-2xl shadow-mar/25 lg:block xl:right-4" fetchpriority="high">
           <div class="max-w-2xl">
             <p class="mb-4 inline-flex items-center gap-2 rounded-full bg-white/80 px-4 py-1.5 text-sm font-semibold text-mar">
               <span data-icono="pin" class="h-4 w-4"></span> Somo, Cantabria
@@ -324,6 +324,7 @@
   <footer class="bg-[#0F2338] text-white/80">
     <div class="contenedor grid gap-10 px-[max(5vw,16px)] py-14 sm:grid-cols-2 lg:grid-cols-4 xl:px-0">
       <div class="lg:col-span-2">
+        <img src="img/logo-160.webp" alt="Logotipo Apartamentos Turísticos Somo" width="96" height="96" class="mb-4 h-24 w-24">
         <p class="font-serif text-2xl font-semibold text-white">Apartamentos Turísticos Somo</p>
         <p class="mt-3 max-w-md">Alojamientos equipados entre playa y naturaleza en Somo, Cantabria. Reserva directa con trato cercano.</p>
         <p class="mt-4 text-sm">Nº de registro turístico: <span class="registro-turismo font-semibold text-white">[Nº Registro Turismo Cantabria]</span></p>
