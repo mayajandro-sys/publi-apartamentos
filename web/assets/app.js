@@ -51,11 +51,12 @@
       colores: ['#C7DAE9', '#DFE7E1', '#E6DCCB'],
       etiquetas: [
         { t: '3 habitaciones', icono: 'cama' },
+        { t: '2 baños', icono: 'bano' },
         { t: 'Jardín y columpios', icono: 'arbol', ok: true },
         { t: 'Parking gratuito', icono: 'parking', ok: true },
         { t: 'No mascotas', icono: 'sinmascota', no: true },
       ],
-      resumen: 'El más amplio de El Burby: tres dormitorios para familias grandes o grupos de amigos, con terraza privada y jardín con columpios.',
+      resumen: 'El más amplio de El Burby: tres dormitorios y dos baños para familias grandes o grupos de amigos, con terraza privada y jardín con columpios.',
       descripcion: [
         'El apartamento más espacioso del complejo El Burby: tres habitaciones, dos baños, salón con vigas de madera y paredes de piedra, y un comedor independiente con mesa para toda la familia. Ideal para familias numerosas o grupos que quieren estar juntos sin renunciar a su espacio.',
         'Cocina completamente equipada, ropa de cama, toallas y Wi-Fi de alta velocidad. Terraza de uso privado, zonas comunes ajardinadas con columpios y parking gratuito dentro de la finca.',
@@ -228,6 +229,7 @@
     bus: '<rect x="4" y="3" width="16" height="15" rx="3"/><path d="M4 11h16"/><path d="M7 18v3M17 18v3"/><circle cx="8" cy="14.5" r=".8" fill="currentColor"/><circle cx="16" cy="14.5" r=".8" fill="currentColor"/>',
     etiqueta: '<path d="M3 12V4a1 1 0 0 1 1-1h8l9 9-9 9z"/><circle cx="7.5" cy="7.5" r="1.5"/>',
     mano: '<path d="M11 17l2 2a1.4 1.4 0 0 0 2-2"/><path d="m14 14 2.5 2.5a1.4 1.4 0 0 0 2-2l-3.9-3.9a3 3 0 0 0-4.2 0l-.9.9a1.4 1.4 0 0 1-2-2l2.8-2.8a5 5 0 0 1 6.1-.8l.5.3a3 3 0 0 0 2.1.4L21 6"/><path d="m21 3 1 11h-2"/><path d="M3 3 2 14l6.5 6.5a1.4 1.4 0 0 0 2-2"/><path d="M3 4h8"/>',
+    bano: '<path d="M4 12h16v2a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M6 12V5a2 2 0 0 1 3.5-1.3"/><path d="M7 19l-1 2M17 19l1 2"/>',
     reloj: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
     calendario: '<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/>',
     pin: '<path d="M12 22s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="10" r="2.5"/>',
