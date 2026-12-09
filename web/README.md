@@ -5,7 +5,7 @@ Web estática (HTML + Tailwind CSS + JavaScript, sin servidor) para captar reser
 | Dirección | Qué muestra |
 |---|---|
 | `#inicio`, `#apartamentos`, `#entorno`, `#faq`, `#contacto` | Página principal y sus secciones |
-| `#burby-2a`, `#burby-2b`, `#burby-3`, `#villa-luisa` | Ficha completa de cada apartamento |
+| `#burby-1`, `#burby-2`, `#burby-3`, `#villa-luisa` | Ficha completa de cada apartamento |
 | `#aviso-legal` | Aviso legal y privacidad |
 
 ## Archivos
@@ -20,10 +20,10 @@ Web estática (HTML + Tailwind CSS + JavaScript, sin servidor) para captar reser
 Abre `assets/app.js` y edita el bloque `APARTAMENTOS`. Cada foto es así:
 
 ```js
-{ src: 'img/burby-2a-salon-1.webp', label: 'FOTO_BURBY_2A_1', alt: 'Salón luminoso' }
+{ src: 'img/burby-2-salon-1.webp', label: 'FOTO_BURBY_2_1', alt: 'Salón luminoso' }
 ```
 
-Si `src` está vacío se muestra un marcador elegante con la etiqueta (`FOTO_BURBY_2B_1`, `FOTO_VILLA_LUISA_1`…). Los textos entre `[corchetes]` son datos pendientes de confirmar.
+Si `src` está vacío se muestra un marcador elegante con la etiqueta (`FOTO_BURBY_JARDIN`, `FOTO_VILLA_LUISA_1`…). Los textos entre `[corchetes]` son datos pendientes de confirmar.
 
 Para la imagen principal de portada, rellena `NEGOCIO.fotoHero` (por ejemplo `'img/hero.webp'`). Para el registro turístico, `NEGOCIO.registroTurismo`.
 

@@ -5,11 +5,11 @@
      ENTORNO, VENTAJAS y FAQ de este archivo.
    - Navegación de una sola página (SPA) con el "#" de la dirección:
        #inicio, #apartamentos, #entorno, #faq, #contacto  → página principal
-       #burby-2a, #burby-2b, #burby-3, #villa-luisa        → ficha del apartamento
+       #burby-1, #burby-2, #burby-3, #villa-luisa        → ficha del apartamento
        #aviso-legal                                         → aviso legal
    - FOTOS: en cada apartamento, rellena "src" con la ruta de la foto
-     (por ejemplo "img/burby-2a-1.jpg"). Mientras "src" esté vacío se
-     muestra un marcador con su etiqueta (FOTO_BURBY_2A_1, etc.).
+     (por ejemplo "img/burby-2-1.jpg"). Mientras "src" esté vacío se
+     muestra un marcador con su etiqueta (FOTO_BURBY_2_1, etc.).
    ================================================================== */
 (() => {
   'use strict';
@@ -44,75 +44,9 @@
 
   const APARTAMENTOS = [
     {
-      id: 'burby-2a',
+      id: 'burby-1',
       edificio: 'burby',
-      nombre: 'El Burby · 2 Hab. A',
-      habitaciones: 2,
-      colores: ['#CFE0EE', '#E4EBE4', '#EAE3D9'],
-      etiquetas: [
-        { t: '2 habitaciones', icono: 'cama' },
-        { t: 'Jardín y columpios', icono: 'arbol', ok: true },
-        { t: 'Parking gratuito', icono: 'parking', ok: true },
-        { t: 'No mascotas', icono: 'sinmascota', no: true },
-      ],
-      resumen: 'Dos dormitorios, terraza privada y jardín con columpios a la puerta. Pensado para familias que quieren playa por la mañana y tranquilidad por la tarde.',
-      descripcion: [
-        'Apartamento de dos habitaciones en el complejo El Burby, en Somo. Tiene todo lo necesario para una escapada o unas vacaciones completas: cocina totalmente equipada, ropa de cama, toallas y Wi-Fi de alta velocidad.',
-        'Su terraza privada es perfecta para desayunar al aire libre, y los niños tienen los jardines comunes y los columpios a unos pasos. Aparcas gratis dentro de la propia finca y te olvidas del coche: la playa y el barco a Santander están muy cerca.',
-      ],
-      distribucion: ['Dormitorio 1: cama de matrimonio', 'Dormitorio 2: dos camas individuales', 'Salón-comedor y cocina equipada', 'Baño con ducha'],
-      exteriores: BURBY_EXTERIOR,
-      parking: 'Parking gratuito al aire libre dentro de la propiedad',
-      mascotas: false,
-      fotos: [
-        { src: 'img/burby-2a-salon-1.webp', label: 'FOTO_BURBY_2A_1', alt: 'Salón luminoso con sofá y televisión' },
-        { src: 'img/burby-2a-terraza.webp', label: 'FOTO_BURBY_2A_2', alt: 'Terraza privada con mesa y sillas' },
-        { src: 'img/burby-2a-salon-2.webp', label: 'FOTO_BURBY_2A_3', alt: 'Salón con acceso a la cocina' },
-        { src: 'img/burby-2a-cocina.webp', label: 'FOTO_BURBY_2A_4', alt: 'Cocina equipada con horno, microondas y lavadora' },
-        { src: 'img/burby-2a-habitacion-1.webp', label: 'FOTO_BURBY_2A_5', alt: 'Dormitorio con cama de matrimonio' },
-        { src: 'img/burby-2a-habitacion-2.webp', label: 'FOTO_BURBY_2A_6', alt: 'Dormitorio de matrimonio con armario' },
-        { src: 'img/burby-2a-habitacion-3.webp', label: 'FOTO_BURBY_2A_7', alt: 'Dormitorio con dos camas individuales' },
-        { src: 'img/burby-2a-bano.webp', label: 'FOTO_BURBY_2A_8', alt: 'Baño con ducha' },
-        { src: '', label: 'FOTO_BURBY_JARDIN', alt: 'Jardín comunitario con columpios' },
-      ],
-    },
-    {
-      id: 'burby-2b',
-      edificio: 'burby',
-      nombre: 'El Burby · 2 Hab. B',
-      habitaciones: 2,
-      colores: ['#D6E4EC', '#E8E6DC', '#EAE3D9'],
-      etiquetas: [
-        { t: '2 habitaciones', icono: 'cama' },
-        { t: 'Terraza privada', icono: 'sol' },
-        { t: 'Jardín y columpios', icono: 'arbol', ok: true },
-        { t: 'No mascotas', icono: 'sinmascota', no: true },
-      ],
-      resumen: 'Luminoso, práctico y con terraza propia. Una base cómoda para recorrer Somo, hacer surf o cruzar en barco a Santander.',
-      descripcion: [
-        'Segundo apartamento de dos habitaciones de El Burby. Cocina equipada con menaje y utensilios, ropa de cama, toallas y Wi-Fi rápido para que solo tengas que llegar y disfrutar.',
-        'Cuenta con su propio espacio de terraza privado y acceso a las amplias zonas ajardinadas de la finca, con columpios. Parking gratuito al aire libre dentro de la propiedad.',
-      ],
-      distribucion: ['Dormitorio 1: dos camas individuales', 'Dormitorio 2: dos camas individuales', 'Salón-comedor y cocina equipada', 'Baño con ducha'],
-      exteriores: BURBY_EXTERIOR,
-      parking: 'Parking gratuito al aire libre dentro de la propiedad',
-      mascotas: false,
-      fotos: [
-        { src: 'img/burby-2b-salon-1.webp', label: 'FOTO_BURBY_2B_1', alt: 'Salón con sofá rojo y comedor' },
-        { src: 'img/burby-2b-terraza.webp', label: 'FOTO_BURBY_2B_2', alt: 'Terraza privada con mesa y sillas' },
-        { src: 'img/burby-2b-salon-2.webp', label: 'FOTO_BURBY_2B_3', alt: 'Comedor y salón con acceso a la cocina' },
-        { src: 'img/burby-2b-cocina.webp', label: 'FOTO_BURBY_2B_4', alt: 'Cocina equipada con horno, microondas y lavadora' },
-        { src: 'img/burby-2b-habitacion-1.webp', label: 'FOTO_BURBY_2B_5', alt: 'Dormitorio con dos camas individuales' },
-        { src: 'img/burby-2b-habitacion-2.webp', label: 'FOTO_BURBY_2B_6', alt: 'Segundo dormitorio con dos camas individuales' },
-        { src: 'img/burby-2b-habitacion-3.webp', label: 'FOTO_BURBY_2B_7', alt: 'Segundo dormitorio con armario' },
-        { src: 'img/burby-2b-bano.webp', label: 'FOTO_BURBY_2B_8', alt: 'Baño con ducha' },
-        { src: '', label: 'FOTO_BURBY_JARDIN', alt: 'Jardín comunitario con columpios' },
-      ],
-    },
-    {
-      id: 'burby-3',
-      edificio: 'burby',
-      nombre: 'El Burby · 3 Hab.',
+      nombre: 'El Burby 1 · 3 Hab.',
       habitaciones: 3,
       colores: ['#C7DAE9', '#DFE7E1', '#E6DCCB'],
       etiquetas: [
@@ -131,16 +65,82 @@
       parking: 'Parking gratuito al aire libre dentro de la propiedad',
       mascotas: false,
       fotos: [
-        { src: 'img/burby-3-salon-1.webp', label: 'FOTO_BURBY_3_1', alt: 'Salón con vigas de madera y sofás' },
-        { src: 'img/burby-3-terraza.webp', label: 'FOTO_BURBY_3_2', alt: 'Terraza privada con mesa y plantas' },
-        { src: 'img/burby-3-salon-2.webp', label: 'FOTO_BURBY_3_3', alt: 'Salón con televisión y pared de piedra' },
-        { src: 'img/burby-3-comedor.webp', label: 'FOTO_BURBY_3_4', alt: 'Comedor con mesa para seis' },
-        { src: 'img/burby-3-cocina.webp', label: 'FOTO_BURBY_3_5', alt: 'Cocina equipada con horno, microondas y lavadora' },
-        { src: 'img/burby-3-habitacion-1.webp', label: 'FOTO_BURBY_3_6', alt: 'Dormitorio con cama de matrimonio' },
-        { src: 'img/burby-3-habitacion-2.webp', label: 'FOTO_BURBY_3_7', alt: 'Segundo dormitorio con cama de matrimonio' },
-        { src: 'img/burby-3-habitacion-3.webp', label: 'FOTO_BURBY_3_8', alt: 'Tercer dormitorio con dos camas individuales' },
-        { src: 'img/burby-3-bano-1.webp', label: 'FOTO_BURBY_3_9', alt: 'Baño con ducha' },
-        { src: 'img/burby-3-bano-2.webp', label: 'FOTO_BURBY_3_10', alt: 'Segundo baño' },
+        { src: 'img/burby-1-salon-1.webp', label: 'FOTO_BURBY_1_1', alt: 'Salón con vigas de madera y sofás' },
+        { src: 'img/burby-1-terraza.webp', label: 'FOTO_BURBY_1_2', alt: 'Terraza privada con mesa y plantas' },
+        { src: 'img/burby-1-salon-2.webp', label: 'FOTO_BURBY_1_3', alt: 'Salón con televisión y pared de piedra' },
+        { src: 'img/burby-1-comedor.webp', label: 'FOTO_BURBY_1_4', alt: 'Comedor con mesa para seis' },
+        { src: 'img/burby-1-cocina.webp', label: 'FOTO_BURBY_1_5', alt: 'Cocina equipada con horno, microondas y lavadora' },
+        { src: 'img/burby-1-habitacion-1.webp', label: 'FOTO_BURBY_1_6', alt: 'Dormitorio con cama de matrimonio' },
+        { src: 'img/burby-1-habitacion-2.webp', label: 'FOTO_BURBY_1_7', alt: 'Segundo dormitorio con cama de matrimonio' },
+        { src: 'img/burby-1-habitacion-3.webp', label: 'FOTO_BURBY_1_8', alt: 'Tercer dormitorio con dos camas individuales' },
+        { src: 'img/burby-1-bano-1.webp', label: 'FOTO_BURBY_1_9', alt: 'Baño con ducha' },
+        { src: 'img/burby-1-bano-2.webp', label: 'FOTO_BURBY_1_10', alt: 'Segundo baño' },
+        { src: '', label: 'FOTO_BURBY_JARDIN', alt: 'Jardín comunitario con columpios' },
+      ],
+    },
+    {
+      id: 'burby-2',
+      edificio: 'burby',
+      nombre: 'El Burby 2 · 2 Hab.',
+      habitaciones: 2,
+      colores: ['#CFE0EE', '#E4EBE4', '#EAE3D9'],
+      etiquetas: [
+        { t: '2 habitaciones', icono: 'cama' },
+        { t: 'Jardín y columpios', icono: 'arbol', ok: true },
+        { t: 'Parking gratuito', icono: 'parking', ok: true },
+        { t: 'No mascotas', icono: 'sinmascota', no: true },
+      ],
+      resumen: 'Dos dormitorios, terraza privada y jardín con columpios a la puerta. Pensado para familias que quieren playa por la mañana y tranquilidad por la tarde.',
+      descripcion: [
+        'Apartamento de dos habitaciones en el complejo El Burby, en Somo. Tiene todo lo necesario para una escapada o unas vacaciones completas: cocina totalmente equipada, ropa de cama, toallas y Wi-Fi de alta velocidad.',
+        'Su terraza privada es perfecta para desayunar al aire libre, y los niños tienen los jardines comunes y los columpios a unos pasos. Aparcas gratis dentro de la propia finca y te olvidas del coche: la playa y el barco a Santander están muy cerca.',
+      ],
+      distribucion: ['Dormitorio 1: cama de matrimonio', 'Dormitorio 2: dos camas individuales', 'Salón-comedor y cocina equipada', 'Baño con ducha'],
+      exteriores: BURBY_EXTERIOR,
+      parking: 'Parking gratuito al aire libre dentro de la propiedad',
+      mascotas: false,
+      fotos: [
+        { src: 'img/burby-2-salon-1.webp', label: 'FOTO_BURBY_2_1', alt: 'Salón luminoso con sofá y televisión' },
+        { src: 'img/burby-2-terraza.webp', label: 'FOTO_BURBY_2_2', alt: 'Terraza privada con mesa y sillas' },
+        { src: 'img/burby-2-salon-2.webp', label: 'FOTO_BURBY_2_3', alt: 'Salón con acceso a la cocina' },
+        { src: 'img/burby-2-cocina.webp', label: 'FOTO_BURBY_2_4', alt: 'Cocina equipada con horno, microondas y lavadora' },
+        { src: 'img/burby-2-habitacion-1.webp', label: 'FOTO_BURBY_2_5', alt: 'Dormitorio con cama de matrimonio' },
+        { src: 'img/burby-2-habitacion-2.webp', label: 'FOTO_BURBY_2_6', alt: 'Dormitorio de matrimonio con armario' },
+        { src: 'img/burby-2-habitacion-3.webp', label: 'FOTO_BURBY_2_7', alt: 'Dormitorio con dos camas individuales' },
+        { src: 'img/burby-2-bano.webp', label: 'FOTO_BURBY_2_8', alt: 'Baño con ducha' },
+        { src: '', label: 'FOTO_BURBY_JARDIN', alt: 'Jardín comunitario con columpios' },
+      ],
+    },
+    {
+      id: 'burby-3',
+      edificio: 'burby',
+      nombre: 'El Burby 3 · 2 Hab.',
+      habitaciones: 2,
+      colores: ['#D6E4EC', '#E8E6DC', '#EAE3D9'],
+      etiquetas: [
+        { t: '2 habitaciones', icono: 'cama' },
+        { t: 'Terraza privada', icono: 'sol' },
+        { t: 'Jardín y columpios', icono: 'arbol', ok: true },
+        { t: 'No mascotas', icono: 'sinmascota', no: true },
+      ],
+      resumen: 'Luminoso, práctico y con terraza propia. Una base cómoda para recorrer Somo, hacer surf o cruzar en barco a Santander.',
+      descripcion: [
+        'Segundo apartamento de dos habitaciones de El Burby. Cocina equipada con menaje y utensilios, ropa de cama, toallas y Wi-Fi rápido para que solo tengas que llegar y disfrutar.',
+        'Cuenta con su propio espacio de terraza privado y acceso a las amplias zonas ajardinadas de la finca, con columpios. Parking gratuito al aire libre dentro de la propiedad.',
+      ],
+      distribucion: ['Dormitorio 1: dos camas individuales', 'Dormitorio 2: dos camas individuales', 'Salón-comedor y cocina equipada', 'Baño con ducha'],
+      exteriores: BURBY_EXTERIOR,
+      parking: 'Parking gratuito al aire libre dentro de la propiedad',
+      mascotas: false,
+      fotos: [
+        { src: 'img/burby-3-salon-1.webp', label: 'FOTO_BURBY_3_1', alt: 'Salón con sofá rojo y comedor' },
+        { src: 'img/burby-3-terraza.webp', label: 'FOTO_BURBY_3_2', alt: 'Terraza privada con mesa y sillas' },
+        { src: 'img/burby-3-salon-2.webp', label: 'FOTO_BURBY_3_3', alt: 'Comedor y salón con acceso a la cocina' },
+        { src: 'img/burby-3-cocina.webp', label: 'FOTO_BURBY_3_4', alt: 'Cocina equipada con horno, microondas y lavadora' },
+        { src: 'img/burby-3-habitacion-1.webp', label: 'FOTO_BURBY_3_5', alt: 'Dormitorio con dos camas individuales' },
+        { src: 'img/burby-3-habitacion-2.webp', label: 'FOTO_BURBY_3_6', alt: 'Segundo dormitorio con dos camas individuales' },
+        { src: 'img/burby-3-habitacion-3.webp', label: 'FOTO_BURBY_3_7', alt: 'Segundo dormitorio con armario' },
+        { src: 'img/burby-3-bano.webp', label: 'FOTO_BURBY_3_8', alt: 'Baño con ducha' },
         { src: '', label: 'FOTO_BURBY_JARDIN', alt: 'Jardín comunitario con columpios' },
       ],
     },
