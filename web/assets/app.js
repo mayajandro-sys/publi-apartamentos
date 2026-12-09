@@ -205,7 +205,7 @@
     { p: '¿Qué incluye el alojamiento?', r: 'Todos los apartamentos incluyen ropa de cama, toallas, cocina completamente equipada con menaje y utensilios, y Wi-Fi gratuito de alta velocidad.' },
     { p: '¿Es buena opción para ir con niños?', r: 'Mucho. El Burby tiene amplias zonas ajardinadas con columpios, y las playas de Somo están muy cerca.' },
     { p: '¿Cómo llego a Santander sin coche?', r: 'Con el barco (la pedreñera) que cruza la bahía cada 30 minutos, o con las líneas regulares de autobús. El aeropuerto de Santander está a pocos minutos.' },
-    { p: '¿A qué hora es la entrada y la salida?', r: 'Te confirmamos los horarios al reservar y, siempre que sea posible, nos adaptamos a tu hora de llegada.' },
+    { p: '¿A qué hora es la entrada y la salida?', r: 'La entrada es a partir de las 16:00 h y la salida antes de las 11:00 h. Si necesitas otro horario, pregúntanos y, siempre que sea posible, nos adaptamos.' },
   ];
 
   /* ---------------------------------------------------------------
@@ -228,6 +228,7 @@
     bus: '<rect x="4" y="3" width="16" height="15" rx="3"/><path d="M4 11h16"/><path d="M7 18v3M17 18v3"/><circle cx="8" cy="14.5" r=".8" fill="currentColor"/><circle cx="16" cy="14.5" r=".8" fill="currentColor"/>',
     etiqueta: '<path d="M3 12V4a1 1 0 0 1 1-1h8l9 9-9 9z"/><circle cx="7.5" cy="7.5" r="1.5"/>',
     mano: '<path d="M11 17l2 2a1.4 1.4 0 0 0 2-2"/><path d="m14 14 2.5 2.5a1.4 1.4 0 0 0 2-2l-3.9-3.9a3 3 0 0 0-4.2 0l-.9.9a1.4 1.4 0 0 1-2-2l2.8-2.8a5 5 0 0 1 6.1-.8l.5.3a3 3 0 0 0 2.1.4L21 6"/><path d="m21 3 1 11h-2"/><path d="M3 3 2 14l6.5 6.5a1.4 1.4 0 0 0 2-2"/><path d="M3 4h8"/>',
+    reloj: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
     calendario: '<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/>',
     pin: '<path d="M12 22s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="10" r="2.5"/>',
     telefono: '<path d="M5 3h3.5l1.8 4.5-2.3 1.5a11 11 0 0 0 6 6l1.5-2.3L20 14.5V18a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/>',
@@ -434,6 +435,8 @@
                   ? servicioFila('mascota', '<strong>Se admiten mascotas</strong> (pet-friendly)')
                   : servicioFila('sinmascota', '<strong>No se admiten mascotas</strong>', 'no')}
                 ${a.edificio === 'villa' ? servicioFila('piscina', 'Acceso a piscina comunitaria') : servicioFila('arbol', 'Jardín común con columpios')}
+                ${servicioFila('reloj', '<strong>Entrada</strong> a partir de las 16:00 h')}
+                ${servicioFila('reloj', '<strong>Salida</strong> antes de las 11:00 h')}
               </ul>
             </div>
 
@@ -457,6 +460,7 @@
                     <span>Acepto la <a href="#aviso-legal" class="underline">política de privacidad</a>. *</span>
                   </label>
                 </div>
+                <p class="mt-3 text-xs text-tinta/60">Entrada a partir de las 16:00 h · Salida antes de las 11:00 h</p>
                 <p class="noches mt-3 text-sm font-semibold text-agua" aria-live="polite"></p>
                 <div class="mt-4 grid gap-3">
                   <button type="submit" data-via="whatsapp" class="btn-whatsapp w-full">${icono('whatsapp', 'h-5 w-5')} Enviar por WhatsApp</button>
