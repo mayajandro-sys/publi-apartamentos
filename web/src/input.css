@@ -1,0 +1,84 @@
+/* ============================================================
+   Apartamentos Turísticos Somo · Estilos
+   Fuente de Tailwind CSS v4. Se compila a assets/styles.css:
+     npx @tailwindcss/cli -i src/input.css -o assets/styles.css --minify
+   ============================================================ */
+@import "tailwindcss";
+
+/* Archivos donde Tailwind busca clases */
+@source "../index.html";
+@source "../assets/app.js";
+
+/* Paleta y tipografías de la marca */
+@theme {
+  --color-arena: #FAF8F5;      /* fondos */
+  --color-arena-2: #EAE3D9;    /* contraste de secciones */
+  --color-mar: #16324F;        /* títulos y botones principales */
+  --color-agua: #3E7CB1;       /* detalles marítimos */
+  --color-salvia: #6B8E78;     /* etiquetas positivas */
+  --color-tinta: #22303C;      /* texto */
+  --font-serif: "Lora", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 88px; -webkit-text-size-adjust: 100%; }
+  body { @apply bg-arena text-tinta font-sans antialiased; overflow-x: clip; }
+  h1, h2, h3 { @apply font-serif text-mar; text-wrap: balance; }
+  :focus-visible { outline: 3px solid var(--color-agua); outline-offset: 2px; border-radius: 6px; }
+  [hidden] { display: none !important; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+  }
+}
+
+@layer components {
+  /* Botones */
+  .btn-primario { @apply inline-flex items-center justify-center gap-2 rounded-full px-6 font-semibold transition min-h-11 cursor-pointer bg-mar text-white hover:bg-agua; }
+  .btn-secundario { @apply inline-flex items-center justify-center gap-2 rounded-full px-6 font-semibold transition min-h-11 cursor-pointer border border-mar/25 bg-white text-mar hover:border-mar; }
+  .btn-whatsapp { @apply inline-flex items-center justify-center gap-2 rounded-full px-6 font-semibold transition min-h-11 cursor-pointer bg-[#1F8F55] text-white hover:bg-[#177345]; }
+
+  /* Etiquetas rápidas */
+  .tag { @apply inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-[13px] font-medium bg-arena-2 text-mar; }
+  .tag-ok { @apply bg-salvia/15 text-[#3F5E4A]; }
+  .tag-no { @apply bg-[#E9E4DE] text-[#6A5F55]; }
+
+  /* Formularios */
+  .campo { @apply flex flex-col gap-1.5 text-sm font-medium text-mar; }
+  .input { @apply w-full rounded-xl border border-mar/15 bg-white px-4 py-3 text-base text-tinta font-normal placeholder:text-tinta/40 focus:border-agua focus:outline-none focus:ring-2 focus:ring-agua/30; }
+  .aviso-form { @apply rounded-xl px-4 py-3 text-sm; }
+
+  /* Secciones */
+  .banda { @apply px-[max(5vw,16px)] py-16 md:py-24; }
+  .contenedor { @apply mx-auto max-w-6xl; }
+  .titulo-seccion { @apply text-3xl md:text-[42px] leading-[1.1] font-semibold; }
+  .entradilla { @apply mt-4 max-w-2xl text-[17px] text-tinta/75; }
+
+  /* Placeholder de foto (se ve hasta que se sustituye por la foto real) */
+  .ph {
+    position: relative; display: flex; align-items: flex-end; justify-content: flex-start;
+    background:
+      radial-gradient(120% 70% at 80% 0%, rgb(255 255 255 / .55), transparent 60%),
+      linear-gradient(170deg, var(--ph1, #CFE0EE) 0%, var(--ph2, #E6E9E4) 55%, var(--ph3, #EAE3D9) 100%);
+    overflow: hidden;
+  }
+  .ph::after { /* olas suaves */
+    content: ""; position: absolute; inset: auto 0 0 0; height: 38%;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 80' preserveAspectRatio='none'%3E%3Cpath d='M0 30 Q50 10 100 30 T200 30 T300 30 T400 30 V80 H0Z' fill='%233E7CB1' fill-opacity='.18'/%3E%3Cpath d='M0 50 Q50 32 100 50 T200 50 T300 50 T400 50 V80 H0Z' fill='%2316324F' fill-opacity='.12'/%3E%3C/svg%3E") bottom/100% 100% no-repeat;
+  }
+  .ph-label {
+    position: relative; z-index: 1; margin: 12px; padding: 4px 10px; border-radius: 999px;
+    background: rgb(255 255 255 / .85); color: var(--color-mar);
+    font: 600 12px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: .02em;
+  }
+
+  /* Miniaturas de la galería */
+  .mini { @apply relative shrink-0 overflow-hidden rounded-xl ring-2 ring-transparent transition; }
+  .mini[aria-current="true"] { @apply ring-agua; }
+
+  /* Preguntas frecuentes */
+  details.faq summary { list-style: none; }
+  details.faq summary::-webkit-details-marker { display: none; }
+  details.faq[open] .faq-icono { transform: rotate(45deg); }
+}

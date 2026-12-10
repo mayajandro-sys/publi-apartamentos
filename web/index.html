@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Apartamentos Turísticos Somo · Alquiler vacacional en Somo, Cantabria</title>
+  <meta name="description" content="Apartamentos totalmente equipados en Somo (Cantabria), junto a la playa. El Burby: 2 y 3 habitaciones con jardín y columpios. Villa Luisa: 1 habitación con piscina y admite mascotas. Reserva directa sin comisiones.">
+  <meta property="og:title" content="Apartamentos Turísticos Somo">
+  <meta property="og:description" content="Playa, surf y naturaleza en Somo, a un paseo en barco de Santander. Reserva directa, mejor precio.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta name="theme-color" content="#16324F">
+  <meta property="og:image" content="img/og-image.jpg">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+
+  <!-- Tipografías: Lora (títulos) + Plus Jakarta Sans (textos) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Estilos compilados con Tailwind (ver src/input.css) -->
+  <link rel="stylesheet" href="assets/styles.css">
+
+  <!-- Datos estructurados para Google -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LodgingBusiness",
+    "name": "Apartamentos Turísticos Somo",
+    "telephone": "+34 606 888 231",
+    "address": { "@type": "PostalAddress", "addressLocality": "Somo", "addressRegion": "Cantabria", "addressCountry": "ES" },
+    "amenityFeature": [
+      { "@type": "LocationFeatureSpecification", "name": "Wi-Fi gratuito", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Parking", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Cocina equipada", "value": true }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a href="#contenido" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-lg focus:bg-white focus:px-4 focus:py-2">Saltar al contenido</a>
+
+  <!-- ===================== HEADER FIJO ===================== -->
+  <header id="cabecera" class="sticky top-0 z-50 border-b border-mar/10 bg-arena/90 backdrop-blur-md">
+    <div class="mx-auto flex h-[72px] max-w-7xl items-center justify-between gap-4 px-[max(4vw,16px)]">
+      <a href="#inicio" class="flex items-center gap-2.5" aria-label="Apartamentos Turísticos Somo, ir al inicio">
+        <!-- Logo -->
+        <img src="img/logo-160.webp" alt="" width="48" height="48" class="h-12 w-12 shrink-0 drop-shadow-sm">
+        <span class="leading-tight">
+          <span class="block whitespace-nowrap font-serif text-[16px] font-semibold text-mar sm:text-[17px]">Apartamentos Turísticos Somo</span>
+          <span class="hidden text-xs text-tinta/60 sm:block">Somo · Cantabria</span>
+        </span>
+      </a>
+
+      <nav aria-label="Principal" class="hidden xl:block">
+        <ul class="flex items-center gap-6 whitespace-nowrap text-[15px] font-medium text-mar">
+          <li><a class="nav-link hover:text-agua" href="#inicio">Inicio</a></li>
+          <li><a class="nav-link hover:text-agua" href="#apartamentos">Nuestros Apartamentos</a></li>
+          <li><a class="nav-link hover:text-agua" href="#entorno">El Entorno</a></li>
+          <li><a class="nav-link hover:text-agua" href="#faq">Preguntas Frecuentes</a></li>
+          <li><a class="nav-link hover:text-agua" href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <a href="#reservar" class="btn-primario hidden whitespace-nowrap text-[15px] sm:inline-flex">Consultar Disponibilidad</a>
+        <button id="btn-menu" class="inline-flex h-11 w-11 items-center justify-center rounded-full text-mar hover:bg-arena-2 xl:hidden" aria-expanded="false" aria-controls="menu-movil" aria-label="Abrir menú">
+          <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menú móvil -->
+    <nav id="menu-movil" aria-label="Menú móvil" class="border-t border-mar/10 bg-arena px-[max(5vw,16px)] pb-5 xl:hidden" hidden>
+      <ul class="flex flex-col text-lg font-medium text-mar">
+        <li><a class="block py-3" href="#inicio">Inicio</a></li>
+        <li><a class="block py-3" href="#apartamentos">Nuestros Apartamentos</a></li>
+        <li><a class="block py-3" href="#entorno">El Entorno</a></li>
+        <li><a class="block py-3" href="#faq">Preguntas Frecuentes</a></li>
+        <li><a class="block py-3" href="#contacto">Contacto</a></li>
+      </ul>
+      <a href="#reservar" class="btn-primario mt-3 w-full">Consultar Disponibilidad</a>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <!-- =====================================================
+         VISTA 1 · PÁGINA PRINCIPAL
+         ===================================================== -->
+    <div id="vista-inicio">
+
+      <!-- ---------- HERO ---------- -->
+      <section id="inicio" class="relative isolate overflow-hidden">
+        <!-- Imagen principal. Mientras no haya foto se muestra esta ilustración de costa.
+             Para usar una foto: pon NEGOCIO.fotoHero = "img/hero.jpg" en assets/app.js -->
+        <div id="hero-media" class="absolute inset-0 -z-10">
+          <svg class="h-full w-full" viewBox="0 0 1440 720" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <defs>
+              <linearGradient id="cielo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#BFD7EA"/><stop offset=".55" stop-color="#EEF2F2"/><stop offset="1" stop-color="#FAF1E4"/></linearGradient>
+              <linearGradient id="mar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3E7CB1"/><stop offset="1" stop-color="#16324F"/></linearGradient>
+              <linearGradient id="duna" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F1E8DA"/><stop offset="1" stop-color="#E2D4BE"/></linearGradient>
+            </defs>
+            <rect width="1440" height="720" fill="url(#cielo)"/>
+            <circle cx="1080" cy="190" r="86" fill="#FFF6E3"/>
+            <circle cx="1080" cy="190" r="130" fill="#FFF6E3" opacity=".35"/>
+            <!-- Montes al fondo -->
+            <path d="M0 380 C 180 330 300 350 420 335 S 700 300 860 340 S 1200 320 1440 350 V430 H0Z" fill="#9DB7C9" opacity=".55"/>
+            <path d="M620 352 l14 -20 8 0 0 -14 6 0 0 14 10 0 12 20z" fill="#7F9BB0" opacity=".6"/>
+            <!-- Mar -->
+            <rect y="400" width="1440" height="320" fill="url(#mar)"/>
+            <g fill="none" stroke="#FFFFFF" stroke-linecap="round" opacity=".35" stroke-width="2.5">
+              <path d="M80 450 q40 -10 80 0 t80 0"/><path d="M420 470 q40 -10 80 0 t80 0"/><path d="M900 445 q40 -10 80 0 t80 0"/><path d="M1180 480 q40 -10 80 0 t80 0"/>
+            </g>
+            <!-- Barco (la pedreñera) -->
+            <g transform="translate(760 432)"><path d="M0 0 h70 l-10 14 h-52z" fill="#FAF8F5"/><rect x="18" y="-12" width="30" height="12" rx="2" fill="#FAF8F5"/><rect x="24" y="-9" width="6" height="5" fill="#3E7CB1"/><rect x="34" y="-9" width="6" height="5" fill="#3E7CB1"/></g>
+            <!-- Espuma y orilla -->
+            <path d="M0 560 C 200 540 380 575 560 555 S 900 530 1100 552 S 1330 545 1440 540 V720 H0Z" fill="#E9F1F5" opacity=".7"/>
+            <path d="M0 585 C 220 560 420 600 640 578 S 980 560 1200 585 S 1380 575 1440 570 V720 H0Z" fill="url(#duna)"/>
+            <!-- Hierba de duna -->
+            <g stroke="#8FA88F" stroke-width="3" stroke-linecap="round" fill="none">
+              <path d="M1180 600 q-10 -40 -30 -60"/><path d="M1190 600 q0 -45 10 -70"/><path d="M1200 600 q10 -35 35 -55"/><path d="M1260 610 q-8 -30 -26 -48"/><path d="M1270 610 q6 -34 24 -52"/>
+              <path d="M140 620 q-6 -30 -22 -46"/><path d="M150 620 q4 -36 18 -54"/>
+            </g>
+          </svg>
+          <span class="ph-label absolute bottom-3 right-3 m-0 hidden sm:inline-block">FOTO_HERO</span>
+        </div>
+        <div class="absolute inset-0 -z-10 bg-gradient-to-b from-arena/70 via-arena/20 to-mar/30"></div>
+
+        <div class="relative mx-auto flex min-h-[calc(100svh-72px)] max-w-6xl flex-col justify-center gap-10 px-[max(5vw,16px)] py-16 xl:px-0 md:min-h-[640px]">
+          <!-- Logo grande en escritorio -->
+          <img src="img/logo-512.webp" alt="Logotipo Apartamentos Turísticos Somo · Disfruta Cantabria" width="300" height="300" class="pointer-events-none absolute right-0 top-14 hidden h-[300px] w-[300px] rounded-full shadow-2xl shadow-mar/25 lg:block xl:right-4" fetchpriority="high">
+          <div class="max-w-2xl">
+            <p class="mb-4 inline-flex items-center gap-2 rounded-full bg-white/80 px-4 py-1.5 text-sm font-semibold text-mar">
+              <span data-icono="pin" class="h-4 w-4"></span> Somo, Cantabria
+            </p>
+            <h1 class="text-[40px] font-semibold leading-[1.05] sm:text-5xl md:text-6xl">Despierta junto al Cantábrico en Somo</h1>
+            <p class="mt-5 max-w-xl text-lg text-tinta/80 md:text-xl">Apartamentos totalmente equipados entre playa y naturaleza, a un paseo en barco de Santander. Reserva directamente con nosotros, sin comisiones.</p>
+          </div>
+
+          <!-- Barra rápida de consulta de fechas -->
+          <form id="reservar" class="grid w-full gap-3 rounded-3xl bg-white/95 p-4 shadow-xl shadow-mar/10 ring-1 ring-mar/5 sm:grid-cols-2 lg:grid-cols-[1fr_1fr_1.3fr_0.8fr_auto] lg:items-end" novalidate>
+            <label class="campo">Llegada
+              <input type="date" name="entrada" class="input" required>
+            </label>
+            <label class="campo">Salida
+              <input type="date" name="salida" class="input" required>
+            </label>
+            <label class="campo">Apartamento
+              <select name="apartamento" class="input" id="rapida-apartamento">
+                <option value="">Cualquiera disponible</option>
+              </select>
+            </label>
+            <label class="campo">Huéspedes
+              <input type="number" name="huespedes" min="1" max="10" value="2" class="input" inputmode="numeric">
+            </label>
+            <button type="submit" class="btn-primario h-[50px] sm:col-span-2 lg:col-span-1">
+              <span data-icono="whatsapp" class="h-5 w-5"></span> Consultar
+            </button>
+            <p class="error-form text-sm text-[#A4462F] sm:col-span-2 lg:col-span-5" role="alert" hidden></p>
+            <p class="text-xs text-tinta/60 sm:col-span-2 lg:col-span-5">Te respondemos por WhatsApp con disponibilidad y precio. Sin compromiso.</p>
+          </form>
+        </div>
+      </section>
+
+      <!-- ---------- CATÁLOGO DE ALOJAMIENTOS ---------- -->
+      <section id="apartamentos" class="banda">
+        <div class="contenedor">
+          <h2 class="titulo-seccion">Nuestros apartamentos</h2>
+          <p class="entradilla">Cuatro alojamientos en dos ubicaciones de Somo. Todos con ropa de cama, toallas, cocina completa y Wi-Fi rápido.</p>
+
+          <!-- Edificio A: El Burby -->
+          <div class="mt-12">
+            <div class="flex flex-wrap items-end justify-between gap-3 border-b border-mar/10 pb-4">
+              <div>
+                <h3 class="text-2xl font-semibold">Complejo El Burby</h3>
+                <p class="mt-1 text-tinta/70">3 apartamentos · jardines comunes con columpios · parking gratuito</p>
+              </div>
+              <span class="tag tag-no"><span data-icono="sinmascota" class="h-4 w-4"></span> No admite mascotas</span>
+            </div>
+            <div id="lista-burby" class="mt-6 grid gap-6 md:grid-cols-2 lg:grid-cols-3"></div>
+          </div>
+
+          <!-- Edificio B: Villa Luisa -->
+          <div class="mt-16">
+            <div class="flex flex-wrap items-end justify-between gap-3 border-b border-mar/10 pb-4">
+              <div>
+                <h3 class="text-2xl font-semibold">Villa Luisa Apartments</h3>
+                <p class="mt-1 text-tinta/70">1 apartamento independiente · dos terrazas · piscina comunitaria</p>
+              </div>
+              <span class="tag tag-ok"><span data-icono="mascota" class="h-4 w-4"></span> Pet-friendly</span>
+            </div>
+            <div class="mt-6 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+              <div id="lista-villa" class="contents"></div>
+              <!-- Destacado de Villa Luisa -->
+              <aside class="flex flex-col justify-center rounded-3xl bg-arena-2 p-8 lg:col-span-2 lg:p-12">
+                <h4 class="font-serif text-[28px] font-semibold leading-tight text-mar">Tu escapada en pareja, con piscina y con tu mascota</h4>
+                <ul class="mt-6 grid gap-4 text-[16px] sm:grid-cols-2">
+                  <li class="flex items-start gap-3"><span data-icono="sol" class="h-6 w-6 text-agua"></span>Dos terrazas privadas de uso exclusivo</li>
+                  <li class="flex items-start gap-3"><span data-icono="piscina" class="h-6 w-6 text-agua"></span>Acceso a piscina comunitaria</li>
+                  <li class="flex items-start gap-3"><span data-icono="parking" class="h-6 w-6 text-agua"></span>Plaza de parking privado incluida</li>
+                  <li class="flex items-start gap-3"><span data-icono="mascota" class="h-6 w-6 text-salvia"></span>Tu perro también es bienvenido</li>
+                </ul>
+                <a href="#villa-luisa" class="btn-secundario mt-8 self-start">Ver Villa Luisa</a>
+              </aside>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ---------- DESCUBRE SOMO Y SU ENTORNO ---------- -->
+      <section id="entorno" class="banda bg-mar text-white">
+        <div class="contenedor">
+          <h2 class="titulo-seccion !text-white">Descubre Somo y su entorno</h2>
+          <p class="entradilla !text-white/80">Playas abiertas al Cantábrico, naturaleza y Santander al otro lado de la bahía. Todo cerca, sin necesidad de coger el coche cada día.</p>
+          <ul id="lista-entorno" class="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-5"></ul>
+        </div>
+      </section>
+
+      <!-- ---------- VENTAJAS DE RESERVAR DIRECTO ---------- -->
+      <section id="ventajas" class="banda bg-arena-2">
+        <div class="contenedor grid gap-10 lg:grid-cols-[1fr_1.6fr] lg:items-center">
+          <div>
+            <h2 class="titulo-seccion">Reserva directo, sale mejor</h2>
+            <p class="entradilla">Hablas con nosotros, no con una plataforma. Así podemos darte el mejor precio y adaptarnos a lo que necesitas.</p>
+            <a href="#contacto" class="btn-primario mt-8">Pedir precio sin compromiso</a>
+          </div>
+          <ul id="lista-ventajas" class="grid gap-4 sm:grid-cols-2"></ul>
+        </div>
+      </section>
+
+      <!-- ---------- PREGUNTAS FRECUENTES ---------- -->
+      <section id="faq" class="banda">
+        <div class="contenedor grid gap-10 lg:grid-cols-[1fr_1.6fr]">
+          <div>
+            <h2 class="titulo-seccion">Preguntas frecuentes</h2>
+            <p class="entradilla">¿No encuentras tu respuesta? Escríbenos por WhatsApp y te contestamos enseguida.</p>
+          </div>
+          <div id="lista-faq" class="divide-y divide-mar/10 border-y border-mar/10"></div>
+        </div>
+      </section>
+
+      <!-- ---------- CONTACTO (formulario por correo) ---------- -->
+      <section id="contacto" class="banda bg-arena-2">
+        <div class="contenedor grid gap-10 lg:grid-cols-[1fr_1.3fr]">
+          <div>
+            <h2 class="titulo-seccion">Contacto</h2>
+            <p class="entradilla">Llámanos, escríbenos por WhatsApp o déjanos tus datos y te respondemos por correo.</p>
+            <ul class="mt-8 space-y-4 text-[17px]">
+              <li><a class="dato-tel flex items-center gap-3 font-semibold text-mar hover:text-agua" href="tel:+34606888231"><span data-icono="telefono" class="h-6 w-6 text-agua"></span> 606 888 231</a></li>
+              <li><a class="dato-wa flex items-center gap-3 font-semibold text-mar hover:text-agua" href="#" target="_blank" rel="noopener"><span data-icono="whatsapp" class="h-6 w-6 text-[#1F8F55]"></span> WhatsApp 606 888 231</a></li>
+              <li class="flex items-center gap-3 text-tinta/80"><span data-icono="pin" class="h-6 w-6 text-agua"></span> Somo, Ribamontán al Mar · Cantabria</li>
+            </ul>
+          </div>
+
+          <form id="form-contacto" class="rounded-3xl bg-white p-6 shadow-sm ring-1 ring-mar/5 md:p-8" novalidate>
+            <h3 class="text-2xl font-semibold">Envíanos tu consulta</h3>
+            <div class="mt-6 grid gap-4 sm:grid-cols-2">
+              <label class="campo">Nombre *
+                <input name="nombre" class="input" autocomplete="name" required>
+              </label>
+              <label class="campo">Número de teléfono *
+                <input name="telefono" type="tel" class="input" autocomplete="tel" inputmode="tel" required>
+              </label>
+              <label class="campo sm:col-span-2">Correo electrónico *
+                <input name="email" type="email" class="input" autocomplete="email" required>
+              </label>
+              <label class="campo sm:col-span-2">Motivo *
+                <select name="motivo" class="input" required>
+                  <option value="">Elige una opción</option>
+                  <option>Consultar disponibilidad y precio</option>
+                  <option>Información sobre un apartamento</option>
+                  <option>Estancia larga o de temporada</option>
+                  <option>Modificar o consultar una reserva</option>
+                  <option>Otro motivo</option>
+                </select>
+              </label>
+              <label class="campo sm:col-span-2">Cuéntanos (opcional)
+                <textarea name="mensaje" rows="4" class="input" placeholder="Fechas, número de personas, preguntas…"></textarea>
+              </label>
+              <!-- Campo trampa antispam (oculto a personas) -->
+              <input type="text" name="_honey" class="hidden" tabindex="-1" autocomplete="off">
+              <label class="flex items-start gap-3 text-sm text-tinta/80 sm:col-span-2">
+                <input type="checkbox" name="privacidad" class="mt-0.5 h-5 w-5 shrink-0 accent-mar" required>
+                <span>He leído y acepto la <a href="#aviso-legal" class="underline">política de privacidad</a>. *</span>
+              </label>
+            </div>
+            <div class="mt-6 flex flex-wrap gap-3">
+              <button type="submit" class="btn-primario"><span data-icono="correo" class="h-5 w-5"></span> Enviar por correo</button>
+            </div>
+            <div class="estado-form mt-4" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </section>
+    </div>
+
+    <!-- =====================================================
+         VISTA 2 · FICHA DE APARTAMENTO (se rellena desde app.js)
+         ===================================================== -->
+    <div id="vista-detalle" hidden></div>
+
+    <!-- =====================================================
+         VISTA 3 · AVISO LEGAL Y PRIVACIDAD
+         ===================================================== -->
+    <div id="vista-legal" class="banda" hidden>
+      <article class="mx-auto max-w-3xl">
+        <a href="#inicio" class="btn-secundario mb-8"><span data-icono="atras" class="h-5 w-5"></span> Volver al inicio</a>
+        <h1 class="text-4xl font-semibold">Aviso legal y privacidad</h1>
+        <div class="mt-8 space-y-5 text-[17px] leading-relaxed text-tinta/85">
+          <h2 class="!mt-10 text-2xl font-semibold">Titular de la web</h2>
+          <p>Titular: <strong>[Nombre y apellidos o razón social]</strong> · NIF: <strong>[NIF]</strong> · Domicilio: <strong>[Dirección]</strong>, Somo (Cantabria) · Teléfono: 606 888 231 · Registro de Turismo de Cantabria: <strong class="registro-turismo">[Nº Registro Turismo Cantabria]</strong>.</p>
+          <h2 class="!mt-10 text-2xl font-semibold">Uso de la web</h2>
+          <p>Esta web informa sobre los alojamientos de Apartamentos Turísticos Somo y permite enviar solicitudes de información y reserva. Las solicitudes no son reservas confirmadas hasta que te respondamos confirmando disponibilidad y condiciones.</p>
+          <h2 class="!mt-10 text-2xl font-semibold">Protección de datos</h2>
+          <p>Los datos que envías en los formularios (nombre, teléfono, correo y mensaje) se usan solo para responder a tu consulta y gestionar tu posible reserva. Responsable: el titular indicado arriba. Base legal: tu consentimiento y la aplicación de medidas precontractuales. No cedemos tus datos a terceros salvo obligación legal; el envío por correo se realiza a través del servicio FormSubmit. Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación y portabilidad escribiendo al teléfono o correo de contacto. También puedes reclamar ante la Agencia Española de Protección de Datos (aepd.es).</p>
+          <h2 class="!mt-10 text-2xl font-semibold">Cookies</h2>
+          <p>Esta web no usa cookies propias de seguimiento ni publicidad. Las tipografías se cargan desde Google Fonts.</p>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="bg-[#0F2338] text-white/80">
+    <div class="contenedor grid gap-10 px-[max(5vw,16px)] py-14 sm:grid-cols-2 lg:grid-cols-4 xl:px-0">
+      <div class="lg:col-span-2">
+        <img src="img/logo-160.webp" alt="Logotipo Apartamentos Turísticos Somo" width="96" height="96" class="mb-4 h-24 w-24">
+        <p class="font-serif text-2xl font-semibold text-white">Apartamentos Turísticos Somo</p>
+        <p class="mt-3 max-w-md">Alojamientos equipados entre playa y naturaleza en Somo, Cantabria. Reserva directa con trato cercano.</p>
+        <p class="mt-4 text-sm">Nº de registro turístico: <span class="registro-turismo font-semibold text-white">[Nº Registro Turismo Cantabria]</span></p>
+      </div>
+      <div>
+        <p class="font-semibold text-white">Contacto</p>
+        <ul class="mt-3 space-y-2">
+          <li><a class="dato-tel hover:text-white" href="tel:+34606888231">Tel. 606 888 231</a></li>
+          <li><a class="dato-wa hover:text-white" href="#" target="_blank" rel="noopener">WhatsApp 606 888 231</a></li>
+          <li><a class="hover:text-white" href="#contacto">Formulario de contacto</a></li>
+          <li>Somo · Cantabria</li>
+        </ul>
+      </div>
+      <div>
+        <p class="font-semibold text-white">Apartamentos</p>
+        <ul id="footer-apartamentos" class="mt-3 space-y-2"></ul>
+      </div>
+    </div>
+    <div class="border-t border-white/10">
+      <div class="contenedor flex flex-wrap items-center justify-between gap-3 px-[max(5vw,16px)] py-5 text-sm xl:px-0">
+        <p>© <span id="anio"></span> Apartamentos Turísticos Somo</p>
+        <p><a href="#aviso-legal" class="hover:text-white">Aviso legal y privacidad</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botón flotante de WhatsApp -->
+  <a id="wa-flotante" href="#" target="_blank" rel="noopener" class="fixed bottom-5 right-5 z-40 flex h-14 w-14 items-center justify-center rounded-full bg-[#1F8F55] text-white shadow-lg shadow-black/20 transition hover:scale-105" aria-label="Escríbenos por WhatsApp">
+    <span data-icono="whatsapp" class="h-7 w-7"></span>
+  </a>
+
+  <script src="assets/app.js" defer></script>
+</body>
+</html>
