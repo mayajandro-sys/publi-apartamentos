@@ -1,0 +1,4 @@
+# Netlify: publica la carpeta web/ tal cual (los estilos ya van compilados en web/assets/styles.css)
+[build]
+  publish = "web"
+  command = "echo 'Sin compilación: web estática'"
